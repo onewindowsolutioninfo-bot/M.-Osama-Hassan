@@ -1,0 +1,6 @@
+{
+  "name": "Daily Target Pro",
+  "description": "Daily Target Pro is a premium modern productivity suite with a dark neon theme. Features include daily task management, habits tracking, custom smart reminders, focus Pomodoro timer, XP levels, and AI-powered productivity suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
